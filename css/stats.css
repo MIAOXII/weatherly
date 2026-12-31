@@ -1,0 +1,29 @@
+/* Stat boxes */
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 16px 22px;
+
+  position: relative;
+  z-index: 1;
+}
+
+.stats div {
+  font-size: 11px;
+
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.stats b {
+  display: block;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  text-transform: none;
+
+  margin-bottom: 3px;
+}

@@ -1,0 +1,15 @@
+/* Temperature chart */
+
+#line {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  margin-top: 12px;
+
+  position: relative;
+  z-index: 1;
+
+  overflow: visible;
+}

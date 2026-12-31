@@ -1,0 +1,24 @@
+/* Weather details */
+
+.details dl {
+  display: grid;
+
+  grid-template-columns:
+    minmax(90px, 1fr)
+    minmax(0, 1fr);
+
+  gap: 11px;
+
+  font-size: 12px;
+
+  position: relative;
+  z-index: 1;
+}
+
+.details dt {
+  opacity: 0.65;
+}
+
+.details dd {
+  overflow-wrap: anywhere;
+}

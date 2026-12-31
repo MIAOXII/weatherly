@@ -1,0 +1,82 @@
+/* Page ka layout */
+
+.app {
+  width: 100%;
+  max-width: 1600px;
+  min-height: calc(100vh - 36px);
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns: 195px minmax(0, 1fr);
+
+  gap: 22px;
+
+  padding: 16px;
+
+  border: 2px solid var(--muted);
+  border-radius: 28px;
+}
+
+main {
+  width: 100%;
+  min-width: 0;
+}
+
+header {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 8px;
+}
+
+.menu {
+  display: none;
+}
+
+.round {
+  width: 42px;
+  height: 42px;
+
+  flex: none;
+
+  border-radius: 50%;
+  background: var(--soft);
+
+  display: grid;
+  place-items: center;
+}
+
+.pink {
+  background: var(--pink);
+  color: #171512;
+}
+
+.grid {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    285px;
+
+  gap: 22px;
+
+  align-items: start;
+}
+
+.col-main,
+.col-side {
+  min-width: 0;
+}
+
+.col-side {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}

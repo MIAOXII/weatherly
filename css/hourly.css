@@ -1,0 +1,46 @@
+/* Hourly bars */
+
+.bars {
+  display: flex;
+  align-items: flex-end;
+
+  gap: 10px;
+
+  overflow-x: auto;
+
+  height: 145px;
+
+  position: relative;
+  z-index: 1;
+
+  padding-bottom: 5px;
+
+  scrollbar-width: thin;
+  scrollbar-color: #17151255 transparent;
+}
+
+.bar {
+  min-width: 30px;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 4px;
+
+  font-size: 10px;
+}
+
+.bar i {
+  width: 5px;
+
+  border-radius: 99px;
+
+  background: #17151255;
+}
+
+.bar:first-child i {
+  background: #171512;
+}

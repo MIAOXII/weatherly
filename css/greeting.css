@@ -1,0 +1,21 @@
+/* Greeting text */
+
+.hello {
+  margin: 10px 0 18px;
+}
+
+h1 {
+  font-size: clamp(28px, 2.5vw, 38px);
+  font-weight: 700;
+
+  letter-spacing: -1.5px;
+}
+
+.hello p {
+  color: var(--muted);
+
+  font-size: 14px;
+  line-height: 1.6;
+
+  margin-top: 5px;
+}

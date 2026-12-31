@@ -1,0 +1,40 @@
+/* Coming hours */
+
+.timeline {
+  list-style: none;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.timeline li {
+  display: grid;
+
+  grid-template-columns: 42px minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 8px;
+
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.timeline li div {
+  background: var(--soft);
+  color: var(--ink);
+
+  border-radius: 14px;
+
+  padding: 12px;
+
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.timeline li:first-child div {
+  background: var(--yellow);
+  color: #171512;
+}

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="View a detailed 7-day weather forecast with daily temperatures, rain chances, wind and UV information.">
+<meta name="author" content="Miaoxii">
+<meta name="theme-color" content="#faf4e3">
+<meta property="og:type" content="website">
+<meta property="og:title" content="7-Day Weather Forecast | Weatherly by Miaoxii">
+<meta property="og:description" content="View a detailed 7-day weather forecast with daily temperatures, rain chances, wind and UV information.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="7-Day Weather Forecast | Weatherly by Miaoxii">
+<meta name="twitter:description" content="View a detailed 7-day weather forecast with daily temperatures, rain chances, wind and UV information.">
+
+<title>7-Day Weather Forecast | Weatherly by Miaoxii</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/sidebar.css">
+<link rel="stylesheet" href="css/search.css">
+<link rel="stylesheet" href="css/greeting.css">
+<link rel="stylesheet" href="css/current.css">
+<link rel="stylesheet" href="css/cards.css">
+<link rel="stylesheet" href="css/hourly.css">
+<link rel="stylesheet" href="css/stats.css">
+<link rel="stylesheet" href="css/chart.css">
+<link rel="stylesheet" href="css/favourites.css">
+<link rel="stylesheet" href="css/details.css">
+<link rel="stylesheet" href="css/forecast.css">
+<link rel="stylesheet" href="css/timeline.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/accessibility.css">
+</head>
+<body>
+<a class="skip-link" href="#top">Skip to main content</a>
+
+<div class="app">
+
+<!-- Sidebar navigation -->
+<aside class="side" id="side" aria-label="Main navigation">
+
+    <div class="logo">
+      weatherly<span>☀</span>
+    </div>
+
+    <nav aria-label="Primary">
+
+      <small>General</small>
+
+      <a href="index.html">▦ Dashboard</a>
+
+      <a href="hourly.html">◷ Hourly</a>
+
+      <a href="forecast.html" class="on" aria-current="page">▤ 7-Day Forecast</a>
+
+      <a href="details.html">◎ Details</a>
+
+      <a href="favourites.html">♡ Favourites</a>
+
+      <small>Settings</small>
+
+      <button type="button" id="unit">⇄ Unit: °C</button>
+
+      <button type="button" id="theme">◐ Dark theme</button>
+
+      <button type="button" id="locate">⌖ My location</button>
+
+    </nav>
+
+  </aside>
+
+<main id="top" tabindex="-1">
+
+<!-- Search bar -->
+<header>
+
+      <button type="button"
+        class="round menu"
+        id="menu"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="side"
+      >
+        ☰
+      </button>
+
+      <form id="search" class="search" role="search" aria-label="Find weather by city">
+
+        <button
+          class="round pink"
+          aria-label="Submit city search"
+          type="submit"
+        >
+          ⌕
+        </button>
+
+        <input
+          id="q"
+          placeholder="Search city..."
+          aria-label="Search for a city"
+          aria-describedby="search-help"
+          autocomplete="off"
+          aria-label="City name"
+        >
+
+        <div class="chips" id="chips" aria-label="Favourite city shortcuts"></div>
+        <span class="visually-hidden" id="search-help">Enter at least two letters. Use arrow keys to browse suggestions and Enter to select.</span>
+
+      </form>
+
+    </header>
+
+<!-- Loading ya error message -->
+<p
+      id="status"
+      class="status"
+      role="status"
+      aria-live="polite"
+    ></p>
+
+<h1 class="page-title">Weekly forecast</h1>
+<div class="page">
+<!-- 7 din ka forecast -->
+<section id="week">
+
+          <h2>7-day forecast</h2>
+
+          <div class="days" id="days"></div>
+
+          <div class="day-info" id="dayInfo"></div>
+
+        </section>
+
+<button class="pill dark wide" id="refresh" type="button" aria-label="Refresh weather data">
+
+          ↻ Refresh weather
+
+        </button>
+
+<p class="credit">
+
+          Weather data:
+
+          <a
+            href="https://open-meteo.com/"
+            target="_blank"
+            rel="noopener"
+          >
+            Open-Meteo
+          </a>
+
+        </p>
+</div>
+
+</main>
+</div>
+
+<!-- Is page ka JavaScript -->
+<script type="module" src="js/pages/forecast.js"></script>
+</body>
+</html>

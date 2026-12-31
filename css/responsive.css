@@ -1,0 +1,289 @@
+/* Laptop, tablet aur mobile sizes */
+
+/* Standard laptop: 1200px to 1450px */
+
+@media (max-width: 1450px) and (min-width: 1101px) {
+
+  body {
+    padding: 12px;
+  }
+
+  .app {
+    min-height: calc(100vh - 24px);
+
+    grid-template-columns: 180px minmax(0, 1fr);
+
+    gap: 16px;
+
+    padding: 13px;
+  }
+
+  .grid {
+    grid-template-columns:
+      minmax(0, 1fr)
+      255px;
+
+    gap: 16px;
+  }
+
+  .side {
+    padding: 22px 10px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .now {
+    gap: 16px;
+    padding: 18px;
+  }
+
+  .stats {
+    gap: 13px 16px;
+  }
+
+}
+
+/* Smaller laptop: 761px to 1100px */
+
+@media (max-width: 1100px) and (min-width: 761px) {
+
+  body {
+    padding: 10px;
+  }
+
+  .app {
+    grid-template-columns: 165px minmax(0, 1fr);
+
+    gap: 13px;
+
+    padding: 12px;
+  }
+
+  .side {
+    padding: 20px 9px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  nav a,
+  nav button {
+    font-size: 12px;
+    padding: 11px 7px;
+  }
+
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .col-side {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+
+    align-items: start;
+  }
+
+  .col-side > section:first-child {
+    grid-row: span 2;
+  }
+
+  .col-side > button,
+  .col-side > .credit {
+    grid-column: 1 / -1;
+  }
+
+  .r1 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .r2,
+  .r3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .now {
+    gap: 13px;
+    padding: 16px;
+  }
+
+  .now strong {
+    font-size: 45px;
+  }
+
+  .now .big {
+    font-size: 43px;
+  }
+
+}
+
+@media (max-width: 760px) {
+
+  body {
+    padding: 0;
+  }
+
+  .app {
+    display: block;
+
+    min-height: 100vh;
+
+    padding: 12px;
+
+    border: 0;
+    border-radius: 0;
+  }
+
+  /* Mobile sidebar */
+
+  .side {
+    display: none;
+
+    position: fixed;
+
+    z-index: 20;
+
+    inset: 0 auto 0 0;
+
+    width: 230px;
+
+    border-radius: 0 20px 20px 0;
+
+    overflow-y: auto;
+
+    box-shadow: 10px 0 35px #00000025;
+  }
+
+  .side.open {
+    display: block;
+  }
+
+  .menu {
+    display: grid;
+  }
+
+  /* Main layout */
+
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .col-side {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Cards */
+
+  .r1,
+  .r2,
+  .r3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .card {
+    padding: 17px;
+  }
+
+  .now {
+    gap: 13px;
+    padding: 16px;
+  }
+
+  .now .big {
+    font-size: 40px;
+  }
+
+  .now strong {
+    font-size: 45px;
+  }
+
+  h1 {
+    font-size: 29px;
+  }
+
+  .chips {
+    display: none;
+  }
+
+  .days {
+    gap: 3px;
+  }
+
+  .days button {
+    font-size: 10px;
+  }
+
+}
+
+@media (max-width: 400px) {
+
+  .app {
+    padding: 10px;
+  }
+
+  header {
+    gap: 7px;
+  }
+
+  .round {
+    width: 38px;
+    height: 38px;
+  }
+
+  .search input {
+    height: 38px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+
+  .now {
+    padding: 13px;
+    gap: 10px;
+  }
+
+  .now strong {
+    font-size: 39px;
+  }
+
+  .now .big {
+    font-size: 33px;
+  }
+
+  .now b {
+    font-size: 15px;
+  }
+
+  .pill {
+    padding: 9px 13px;
+  }
+
+  .card {
+    padding: 14px;
+  }
+
+  .days button span {
+    font-size: 16px;
+  }
+
+  .days button {
+    gap: 5px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+}

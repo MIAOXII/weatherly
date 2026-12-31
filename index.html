@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <!-- Basic SEO -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Weatherly | Live Weather, Hourly & 7-Day Forecast</title>
+
+  <meta name="description" content="Explore live weather conditions, hourly temperature updates, detailed weather information and a 7-day forecast with Weatherly, a modern weather dashboard by Miaoxii.">
+
+  <meta name="author" content="Miaoxii">
+
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <meta name="googlebot" content="index, follow">
+
+  <meta name="theme-color" content="#faf4e3">
+
+  <meta name="application-name" content="Weatherly">
+
+  <meta name="keywords" content="Weatherly, live weather, weather dashboard, weather forecast, hourly weather, 7-day weather forecast, weather application, Miaoxii">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://weatherly.vercel.app/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
+
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+
+  <meta property="og:site_name" content="Weatherly">
+
+  <meta property="og:title" content="Weatherly | Live Weather & 7-Day Forecast">
+
+  <meta property="og:description" content="Discover current weather conditions, hourly temperatures and a 7-day forecast with Weatherly, a modern weather dashboard by Miaoxii.">
+
+  <meta property="og:url" content="https://weatherly.vercel.app/">
+
+  <meta property="og:image" content="https://weatherly.vercel.app/og-image.svg">
+
+  <meta property="og:image:secure_url" content="https://weatherly.vercel.app/og-image.svg">
+
+  <meta property="og:image:type" content="image/png">
+
+  <meta property="og:image:width" content="1200">
+
+  <meta property="og:image:height" content="630">
+
+  <meta property="og:image:alt" content="Weatherly weather dashboard by Miaoxii">
+
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="twitter:title" content="Weatherly | Live Weather & 7-Day Forecast">
+
+  <meta name="twitter:description" content="Check current weather, hourly temperatures and a 7-day forecast with Weatherly by Miaoxii.">
+
+  <meta name="twitter:image" content="https://weatherly.vercel.app/og-image.png">
+
+  <meta name="twitter:image:alt" content="Weatherly weather dashboard by Miaoxii">
+
+  <!-- Structured Data: Web Application -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Weatherly",
+    "url": "https://weatherly.vercel.app/",
+    "description": "A modern responsive weather dashboard providing current weather conditions, hourly forecasts, 7-day forecasts and detailed weather information.",
+    "applicationCategory": "WeatherApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript and a modern web browser.",
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Miaoxii",
+      "url": "https://miaoxii.vercel.app/"
+    },
+    "featureList": [
+      "Current weather conditions",
+      "Hourly weather forecast",
+      "7-day weather forecast",
+      "Temperature trend chart",
+      "Favourite cities",
+      "Weather details",
+      "Temperature unit switching",
+      "Dark theme",
+      "Location-based weather"
+    ],
+    "provider": {
+      "@type": "Organization",
+      "name": "Open-Meteo",
+      "url": "https://open-meteo.com/"
+    }
+  }
+  </script>
+
+  <!-- Font Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+  <link rel="stylesheet" href="css/search.css">
+  <link rel="stylesheet" href="css/greeting.css">
+  <link rel="stylesheet" href="css/current.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/hourly.css">
+  <link rel="stylesheet" href="css/stats.css">
+  <link rel="stylesheet" href="css/chart.css">
+  <link rel="stylesheet" href="css/favourites.css">
+  <link rel="stylesheet" href="css/details.css">
+  <link rel="stylesheet" href="css/forecast.css">
+  <link rel="stylesheet" href="css/timeline.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/accessibility.css">
+
+</head>
+
+<body>
+
+  <!-- Skip Navigation -->
+  <a class="skip-link" href="#top">
+    Skip to main content
+  </a>
+
+  <div class="app">
+
+    <!-- Sidebar Navigation -->
+    <aside
+      class="side"
+      id="side"
+      aria-label="Main navigation"
+    >
+
+      <div class="logo" aria-label="Weatherly home">
+        weatherly<span aria-hidden="true">☀</span>
+      </div>
+
+      <nav aria-label="Primary navigation">
+
+        <small>General</small>
+
+        <a
+          href="index.html"
+          class="on"
+          aria-current="page"
+        >
+          ▦ Dashboard
+        </a>
+
+        <a href="hourly.html">
+          ◷ Hourly
+        </a>
+
+        <a href="forecast.html">
+          ▤ 7-Day Forecast
+        </a>
+
+        <a href="details.html">
+          ◎ Details
+        </a>
+
+        <a href="favourites.html">
+          ♡ Favourites
+        </a>
+
+        <small>Settings</small>
+
+        <button type="button" id="unit">
+          ⇄ Unit: °C
+        </button>
+
+        <button type="button" id="theme">
+          ◐ Dark theme
+        </button>
+
+        <button type="button" id="locate">
+          ⌖ My location
+        </button>
+
+      </nav>
+
+    </aside>
+
+    <!-- Main Application -->
+    <main id="top" tabindex="-1">
+
+      <!-- Search Header -->
+      <header>
+
+        <button
+          type="button"
+          class="round menu"
+          id="menu"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="side"
+        >
+          ☰
+        </button>
+
+        <form
+          id="search"
+          class="search"
+          role="search"
+          aria-label="Find weather by city"
+        >
+
+          <button
+            class="round pink"
+            aria-label="Submit city search"
+            type="submit"
+          >
+            ⌕
+          </button>
+
+          <input
+            id="q"
+            type="search"
+            placeholder="Search city..."
+            aria-label="Search for a city"
+            aria-describedby="search-help"
+            autocomplete="off"
+          >
+
+          <div
+            class="chips"
+            id="chips"
+            aria-label="Favourite city shortcuts"
+          ></div>
+
+          <span
+            class="visually-hidden"
+            id="search-help"
+          >
+            Enter at least two letters. Use arrow keys to browse suggestions and Enter to select.
+          </span>
+
+        </form>
+
+      </header>
+
+      <!-- Application Status -->
+      <p
+        id="status"
+        class="status"
+        role="status"
+        aria-live="polite"
+      ></p>
+
+      <!-- Dashboard Layout -->
+      <div class="grid">
+
+        <!-- Main Content Column -->
+        <div class="col-main">
+
+          <!-- Greeting -->
+          <section class="hello" aria-label="Weather greeting">
+
+            <h1 id="greet">
+              Hello!
+            </h1>
+
+            <p id="summary">
+              Loading weather...
+            </p>
+
+          </section>
+
+          <!-- Current Weather -->
+          <section
+            class="now"
+            aria-label="Current weather conditions"
+          >
+
+            <div>
+
+              <span id="place">
+                —
+              </span>
+
+              <strong id="temp">
+                --°
+              </strong>
+
+            </div>
+
+            <div>
+
+              <b id="cond">
+                —
+              </b>
+
+              <span id="feels"></span>
+
+              <span id="hilo"></span>
+
+            </div>
+
+            <div
+              class="big"
+              id="icon"
+              aria-hidden="true"
+            >
+              ⛅
+            </div>
+
+            <button
+              type="button"
+              id="fav"
+              class="pill dark"
+              aria-label="Save current city to favourites"
+            >
+              ♡ Save
+            </button>
+
+          </section>
+
+          <!-- First Dashboard Row -->
+          <div class="row r1">
+
+            <!-- Hourly Forecast -->
+            <section
+              class="card yellow"
+              id="hourlyCard"
+              aria-labelledby="hourly-heading"
+            >
+
+              <h2 id="hourly-heading">
+                Next 24 hours
+              </h2>
+
+              <p class="hint">
+                Swipe to see all
+              </p>
+
+              <div
+                class="bars"
+                id="bars"
+                aria-label="Hourly temperature forecast"
+              ></div>
+
+            </section>
+
+            <!-- Temperature Chart -->
+            <section
+              class="card pink"
+              aria-labelledby="trend-heading"
+            >
+
+              <h2 id="trend-heading">
+                Temperature trend
+              </h2>
+
+              <div
+                class="stats"
+                id="trendStats"
+              ></div>
+
+              <svg
+                id="line"
+                viewBox="0 0 400 130"
+                role="img"
+                aria-label="24 hour temperature line chart"
+              ></svg>
+
+            </section>
+
+          </div>
+
+          <!-- Second Dashboard Row -->
+          <div
+            class="row r2"
+            id="details"
+          >
+
+            <!-- Weather Conditions -->
+            <section
+              class="card green"
+              aria-labelledby="condition-heading"
+            >
+
+              <h2 id="condition-heading">
+                By condition
+              </h2>
+
+              <div
+                class="stats"
+                id="air"
+              ></div>
+
+            </section>
+
+            <!-- Sun and UV -->
+            <section
+              class="card blue"
+              aria-labelledby="sun-heading"
+            >
+
+              <h2 id="sun-heading">
+                Sun &amp; UV
+              </h2>
+
+              <div
+                class="stats"
+                id="sun"
+              ></div>
+
+            </section>
+
+          </div>
+
+          <!-- Third Dashboard Row -->
+          <div class="row r3">
+
+            <!-- Favourite Places -->
+            <section
+              id="places"
+              aria-labelledby="places-heading"
+            >
+
+              <h2 id="places-heading">
+                Favourite places
+              </h2>
+
+              <ul
+                id="list"
+                class="list"
+                aria-label="Saved favourite cities"
+              ></ul>
+
+            </section>
+
+            <!-- Weather Details -->
+            <section aria-labelledby="weather-details-heading">
+
+              <h2 id="weather-details-heading">
+                Weather details
+              </h2>
+
+              <div
+                class="card pink details"
+                id="detail"
+              ></div>
+
+            </section>
+
+          </div>
+
+        </div>
+
+        <!-- Sidebar Forecast Column -->
+        <div class="col-side">
+
+          <!-- Seven Day Forecast -->
+          <section
+            id="week"
+            aria-labelledby="week-heading"
+          >
+
+            <h2 id="week-heading">
+              7-day forecast
+            </h2>
+
+            <div
+              class="days"
+              id="days"
+              aria-label="Seven day weather forecast"
+            ></div>
+
+            <div
+              class="day-info"
+              id="dayInfo"
+            ></div>
+
+          </section>
+
+          <!-- Coming Hours -->
+          <section aria-labelledby="timeline-heading">
+
+            <h2 id="timeline-heading">
+              Coming hours
+            </h2>
+
+            <ol
+              class="timeline"
+              id="timeline"
+              aria-label="Upcoming weather timeline"
+            ></ol>
+
+          </section>
+
+          <!-- Refresh -->
+          <button
+            class="pill dark wide"
+            id="refresh"
+            type="button"
+            aria-label="Refresh weather data"
+          >
+            ↻ Refresh weather
+          </button>
+
+          <!-- Data Attribution -->
+          <p class="credit">
+
+            Weather data:
+
+            <a
+              href="https://open-meteo.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open-Meteo
+            </a>
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- Dashboard JavaScript -->
+  <script
+    type="module"
+    src="js/pages/dashboard.js"
+  ></script>
+
+</body>
+</html>

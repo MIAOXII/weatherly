@@ -1,0 +1,62 @@
+/* Abhi ka weather card */
+
+.now {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+
+  min-height: 150px;
+
+  background: var(--soft);
+
+  border-radius: 20px;
+
+  padding: 20px 22px;
+
+  margin-bottom: 18px;
+}
+
+.now div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  font-size: 13px;
+}
+
+.now strong {
+  font-size: clamp(44px, 4vw, 60px);
+
+  line-height: 1;
+
+  letter-spacing: -3px;
+}
+
+.now b {
+  font-size: 18px;
+}
+
+.now .big {
+  font-size: 55px;
+
+  margin-left: auto;
+}
+
+.pill {
+  border-radius: 99px;
+
+  padding: 11px 20px;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.dark {
+  background: var(--side);
+  color: white;
+}
+
+.wide {
+  width: 100%;
+}

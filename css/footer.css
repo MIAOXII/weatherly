@@ -1,0 +1,14 @@
+/* Credit line */
+
+.credit {
+  font-size: 11px;
+
+  color: var(--muted);
+
+  text-align: center;
+}
+
+.credit a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

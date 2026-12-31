@@ -1,0 +1,5 @@
+/* Alag pages ka layout */
+
+.page { display: flex; flex-direction: column; gap: 20px; max-width: 900px; }
+.page .row { margin: 0; }
+.page-title { margin-top: 10px; }

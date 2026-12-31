@@ -1,0 +1,28 @@
+/* Colors aur theme */
+
+:root {
+  --bg: #faf4e3;
+  --ink: #171512;
+  --muted: #77705f;
+  --soft: #efe9da;
+  --line: #ded6c2;
+
+  --pink: #f5b8da;
+  --yellow: #f6d96b;
+  --green: #9cab63;
+  --blue: #b7cbef;
+
+  --side: #141210;
+
+  --radius: 20px;
+  --transition: 0.25s ease;
+}
+
+[data-theme="dark"] {
+  --bg: #1d1b18;
+  --ink: #f6f1e4;
+  --muted: #aaa292;
+  --soft: #2b2823;
+  --line: #3b372f;
+  --side: #0d0c0b;
+}
