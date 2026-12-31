@@ -2,7 +2,7 @@
 
 <img src="og-image.png" alt="Weatherly, a modern weather dashboard by Miaoxii" width="100%">
 
-# ☀️ Weatherly
+# Weatherly
 
 **Live weather, hourly updates and a 7-day forecast, in one clean dashboard.**
 
