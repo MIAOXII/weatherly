@@ -1,114 +1,104 @@
-Weatherly 
+<div align="center">
 
-Weatherly is a modern weather dashboard that shows live weather conditions, hourly temperatures, a 7-day forecast, and detailed weather information for any location you search for or save.
+<img src="og-image.png" alt="Weatherly, a modern weather dashboard by Miaoxii" width="100%">
 
-Live site: https://weatherlyforecast.vercel.app/
-Created by: Miaoxii
-Weather data: Open-Meteo
+# ☀️ Weatherly
 
-What the website does
+**Live weather, hourly updates and a 7-day forecast, in one clean dashboard.**
 
-When you open Weatherly, it shows the weather for a location (your current location, or a place you search for). It displays the current temperature, the weather condition, and a short forecast for the next 24 hours, along with more detailed information on other pages.
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-weatherlyforecast.vercel.app-141210?style=for-the-badge&logo=vercel&logoColor=white)](https://weatherlyforecast.vercel.app/)
+[![Built with](https://img.shields.io/badge/Built%20with-HTML%20%7C%20CSS%20%7C%20JS-f6d96b?style=for-the-badge&logoColor=141210)](#-tech-stack)
+[![Data](https://img.shields.io/badge/Weather%20data-Open--Meteo-b7cbef?style=for-the-badge&logoColor=141210)](https://open-meteo.com/)
 
-Navigation
+</div>
 
-The top bar has five pages:
+---
 
-Page 	Link 	What it shows
-Dashboard 	index.html 	The main overview: current weather, next 24 hours, temperature trend, condition breakdown, sun & UV, favourite places, weather details, and 7-day forecast
-Hourly 	hourly.html 	Hour-by-hour weather for the coming hours
-7-Day Forecast 	forecast.html 	Day-by-day forecast for the next seven days
-Details 	details.html 	Detailed conditions: humidity, wind, visibility, pressure, UV index, sunrise and sunset
-Favourites 	favourites.html 	Places you have saved for quick access
+## ✨ Overview
 
-Main features
+Weatherly shows the weather for your **current location** or any place you search for. You get the current temperature and condition, the next 24 hours, a temperature trend, sun and UV info, and a full 7-day outlook. Save the places you check often and find them later under **Favourites**.
 
-1. Search for a location
+## 🚀 Features
 
-Type at least two letters into the search box. Suggestions appear as you type. Use the arrow keys to move through the suggestions and Enter to select one. The weather for that place then loads.
+| | Feature | What it does |
+|:-:|---|---|
+| 🔍 | **Smart search** | Suggestions appear as you type. Use ↑ ↓ and Enter to pick a place. |
+| 📍 | **My location** | Shows the weather where you are (needs browser permission). |
+| 🌡️ | **Current weather** | Big temperature, condition icon and a ♡ Save button. |
+| ⏱️ | **Next 24 hours** | A swipeable strip of hourly forecasts. |
+| 📈 | **Temperature trend** | A chart of how the temperature changes over time. |
+| 🌤️ | **By condition** | See the mix of clear, cloudy and rainy hours at a glance. |
+| ☀️ | **Sun & UV** | UV index plus sunrise and sunset times. |
+| 📋 | **Weather details** | Humidity, wind, visibility, pressure and more. |
+| 📅 | **7-day forecast** | A day-by-day summary for the coming week. |
+| ♡ | **Favourites** | Save places and open them in one click. |
+| °C/°F | **Unit switch** | Switch between Celsius and Fahrenheit anytime. |
 
-2. My location
+## 🗺️ Pages
 
-Click ⌖ My location to use your device's location and show the weather where you currently are. Your browser will ask for permission to share your location. If you deny it, use the search box instead.
+| Page | File | Shows |
+|---|---|---|
+| Dashboard | `index.html` | Overview of everything |
+| Hourly | `hourly.html` | Hour-by-hour forecast |
+| 7-Day Forecast | `forecast.html` | Day-by-day forecast |
+| Details | `details.html` | Humidity, wind, UV, sun times |
+| Favourites | `favourites.html` | Your saved places |
 
-3. Current weather
+## 🛠️ Tech Stack
 
-The main card shows:
+- **HTML5** for structure and SEO meta tags (Open Graph, Twitter Card, JSON-LD)
+- **CSS3** with variables for theming and responsive layouts
+- **Vanilla JavaScript** (ES modules), with no frameworks
+- **Open-Meteo API** for weather and geocoding data
+- **localStorage** to save favourites and unit in your browser
 
-• The place name
-• The current temperature (large number)
-• The weather condition with an icon (for example ⛅)
-• A ♡ Save button to add the place to your favourites
+## 📁 Project Structure
 
-4. Next 24 hours
+```
+weatherly/
+├── index.html · hourly.html · forecast.html · details.html · favourites.html
+├── css/        → one file per part of the UI
+├── js/
+│   ├── app.js          → shared page setup
+│   ├── features/       → theme, search, location, unit, favourites…
+│   ├── pages/          → page-specific rendering
+│   ├── services/       → weather and geocoding API calls
+│   └── utils/          → storage, formatting, DOM helpers
+├── favicon.png · apple-touch-icon.png · og-image.png
+└── robots.txt
+```
 
-A horizontal strip of hourly forecasts for the next day. Swipe sideways to see all of them.
+## ▶️ Run Locally
 
-5. Temperature trend
+The app uses ES modules, so open it through a local server rather than by double-clicking the file.
 
-A graph showing how the temperature is expected to change over time.
+```bash
+# 1. Clone the repo
+git clone https://github.com/MIAOXII/weatherly.git
+cd weatherly
 
-6. By condition
+# 2. Start a local server (pick one)
+npx serve .                 # Node.js
+python3 -m http.server 8000 # Python
 
-A breakdown of the weather by type (for example clear, cloudy, rain), so you can see at a glance what kind of weather to expect.
+# 3. Open http://localhost:8000
+```
 
-7. Sun & UV
+## 📝 Notes
 
-Shows the UV index and sun times (sunrise and sunset). Useful for planning time outdoors or deciding whether to use sun protection.
+- Weather data comes from [Open-Meteo](https://open-meteo.com/), so it is only as current as that service.
+- Favourites and settings are stored in your browser and will not sync across devices.
+- Location features need your permission in the browser.
 
-8. Favourite places
+## 👤 Author
 
-Save places with ♡ Save and access them quickly from the Favourites page or the Favourite places section on the dashboard.
+Built with ❤️ by **[Miaoxii](https://miaoxii.vercel.app/)**
+[![GitHub](https://img.shields.io/badge/GitHub-MIAOXII-141210?style=flat&logo=github)](https://github.com/MIAOXII)
 
-9. Weather details
+---
 
-Extra measurements for the location:
+<div align="center">
 
-• Humidity
-• Wind
-• Visibility
-• Pressure
-• UV index
-• Sunrise and sunset
+If you like this project, give it a ⭐ on GitHub!
 
-10. 7-day forecast
-
-A summary of the weather for each of the next seven days.
-
-11. Coming hours
-
-A list of upcoming hours with their forecast.
-
-12. Refresh weather
-
-Click ↻ Refresh weather to reload the latest data for the location you are viewing.
-
-Settings
-
-Found in the top bar:
-
-• Unit: °C / °F: switches temperatures between Celsius and Fahrenheit.
-• ◐ Dark theme: switches between light and dark colours.
-• ⌖ My location: uses your current location (see above).
-
-Using the site step by step
-
-1. Open https://weatherlyforecast.vercel.app/.
-2. Either click ⌖ My location, or type a city name in the search box and press Enter.
-3. Read the current weather and the next 24 hours on the dashboard.
-4. Open Hourly or 7-Day Forecast for more time-based detail.
-5. Open Details for humidity, wind, UV and sun times.
-6. Click ♡ Save on any place you check often, then find it later under Favourites.
-7. Change the unit or theme in Settings whenever you like.
-8. Click ↻ Refresh weather to update the data.
-
-Notes
-
-• Weather information comes from Open-Meteo, so the data is only as current as that service provides.
-• Saved favourites and settings are stored in your browser, so they may not appear on a different device or browser.
-• The website's pages are built with JavaScript, so they need a modern browser with JavaScript enabled.
-• Location features need permission from your browser.
-
-Credits
-
-Built by Miaoxii. Weather data by Open-Meteo.
+</div>
